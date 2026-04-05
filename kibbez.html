@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Борьба с киберпреступностью</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        :root {
+            --bg: #0a192f;
+            --accent: #64ffda;
+            --text: #ccd6f6;
+            --card: #112240;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            height: 60vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            background: linear-gradient(rgba(10, 25, 47, 0.8), rgba(10, 25, 47, 0.8)), 
+                        url('https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+            border-bottom: 2px solid var(--accent);
+        }
+
+        header h1 {
+            font-size: 3rem;
+            color: var(--accent);
+            margin-bottom: 10px;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: -50px auto 50px;
+            padding: 20px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: var(--card);
+            padding: 30px;
+            border-radius: 10px;
+            transition: transform 0.3s ease;
+            border-left: 4px solid var(--accent);
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+        }
+
+        .card i {
+            font-size: 2.5rem;
+            color: var(--accent);
+            margin-bottom: 20px;
+        }
+
+        .card h3 {
+            margin-top: 0;
+            color: #fff;
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px;
+            background: #020c1b;
+            color: var(--accent);
+            font-size: 0.9rem;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 10px 25px;
+
+
+			border: 1px solid var(--accent);
+            color: var(--accent);
+            text-decoration: none;
+            border-radius: 5px;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: rgba(100, 255, 218, 0.1);
+        }
+
+        max-width: 600px {
+            header h1 { font-size: 2rem; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Борьба с киберпреступностью</h1>
+    <p>Защита цифрового пространства в современном мире</p>
+</header>
+
+<div class="container">
+    <div class="grid">
+        <!-- Метод 1 -->
+        <div class="card">
+            <i class="fas fa-user-shield"></i>
+            <h3>Технические меры</h3>
+            <p>Использование современных антивирусов, брандмауэров (Firewalls) и систем обнаружения вторжений (IDS). Регулярное обновление ПО закрывает "дыры" в безопасности.</p>
+        </div>
+
+        <!-- Метод 2 -->
+        <div class="card">
+            <i class="fas fa-key"></i>
+            <h3>Двухфакторная аутентификация</h3>
+            <p>2FA — один из самых эффективных методов. Даже если злоумышленник узнает ваш пароль, он не сможет войти в аккаунт без кода из SMS или приложения.</p>
+        </div>
+
+        <!-- Метод 3 -->
+        <div class="card">
+            <i class="fas fa-lock"></i>
+            <h3>Шифрование данных</h3>
+            <p>Шифрование конфиденциальной информации (протоколы SSL/TLS, шифрование дисков) делает украденные данные бесполезными для преступников.</p>
+        </div>
+
+        <!-- Метод 4 -->
+        <div class="card">
+            <i class="fas fa-gavel"></i>
+            <h3>Законодательство</h3>
+            <p>Усиление уголовной ответственности за киберпреступления и международное сотрудничество спецслужб позволяют находить и наказывать преступников вне границ.</p>
+        </div>
+
+        <!-- Метод 5 -->
+        <div class="card">
+            <i class="fas fa-brain"></i>
+            <h3>Цифровая гигиена</h3>
+            <p>Обучение сотрудников и граждан основам безопасности: как распознать фишинг, почему нельзя открывать вложения от незнакомцев и зачем нужны сложные пароли.</p>
+        </div>
+
+        <!-- Метод 6 -->
+        <div class="card">
+            <i class="fas fa-database"></i>
+            <h3>Резервное копирование</h3>
+            <p>Регулярный бэкап данных в облако или на внешний носитель — лучшая защита от программ-вымогателей, блокирующих доступ к файлам.</p>
+        </div>
+    </div>
+</div>
+
+<footer>
+    <p>&copy; 2026 Кибербезопасность. Оставайтесь в безопасности в сети.</p>
+</footer>
+
+</body>
+</html>
